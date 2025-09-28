@@ -1,0 +1,193 @@
+/* Reset some basic defaults */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #f8f9fa;
+  color: #121111;
+  line-height: 1.6;
+}
+
+/* Navigation bar */
+header {
+  background-color: #333;
+  padding: 15px 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #00bcd4;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+  background: #e3f2fd;
+}
+
+.hero img {
+  margin-top: 20px;
+  border-radius: 50%;
+  border: 3px solid #0077b6;
+}
+
+/* Section Titles */
+section h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #0077b6;
+}
+
+/* About Section */
+#about {
+  background: #ffffff;
+  padding: 40px 20px;
+}
+
+#about ul {
+  padding-left: 20px;
+}
+
+#about li {
+  margin-bottom: 10px;
+}
+
+/* Education Section */
+#education {
+  background: #f1f1f1;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+#education table {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+#education th, #education td {
+  padding: 15px;
+  border: 2px solid #0077b6;
+}
+
+#education th {
+  background: #0077b6;
+  color: white;
+}
+
+/* Skills Section */
+#skills {
+  background: #ffffff;
+  padding: 40px 20px;
+}
+
+#skills ul {
+  padding-left: 20px;
+}
+
+#skills li {
+  margin-bottom: 10px;
+}
+
+/* Certificates Section */
+#certificates {
+    background-color: #f9f9f9;
+    padding: 40px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.project-card {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 20px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.project-card img {
+    width: 100%;
+    height: auto;
+    margin-top: 10px;
+}
+
+/* Projects Section */
+.projects-container {
+    display: flex;
+    gap: 20px; /* space between cards */
+    justify-content: center; /* center them horizontally */
+    flex-wrap: wrap; /* allows them to stack on smaller screens */
+}
+
+.project-card {
+    background: white;
+    border: 1px solid #ccc;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+/* contact section*/
+#contact {
+    background-color: #f0f0f0;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#contact h2 {
+    color: #2193b0;
+    margin-bottom: 20px;
+}
+
+#contact a {
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#contact a:hover {
+    color: #2193b0;
+}
+
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+  }
+
+  #education table,
+  .project-card {
+    width: 100%;
+    margin: 10px auto;
+  }
+}
+
+
